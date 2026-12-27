@@ -19,10 +19,8 @@ const projects: Project[] = data;
 
 export function ProjectTimeline() {
 	if (!projects.length) return null;
-
 	return (
 		<section className={styles.timeline} aria-labelledby="projects">
-			<h2 id="projects">Projects</h2>
 			<ol>
 				{projects.map(project => (
 					<li key={project.title}>

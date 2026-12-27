@@ -18,7 +18,7 @@ async function getData() {
 
 /* * */
 
-export async function BlogPage() {
+export async function HomePage() {
 	//
 
 	//
@@ -54,6 +54,4 @@ export async function BlogPage() {
 			</Section>
 		</Container>
 	);
-
-	//
 }
