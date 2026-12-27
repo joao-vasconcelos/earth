@@ -3,7 +3,7 @@
 /* * */
 
 import { MainHeaderNavigationToggle } from '@/components/header/MainHeaderNavigationToggle';
-import NavigationData from '@/data/Navigation.json';
+import NavigationData from '@/content/navigation.json';
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { useState } from 'react';

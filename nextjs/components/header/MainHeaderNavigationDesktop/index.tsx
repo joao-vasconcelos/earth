@@ -2,7 +2,7 @@
 
 /* * */
 
-import NavigationData from '@/data/Navigation.json';
+import NavigationData from '@/content/Navigation.json';
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 

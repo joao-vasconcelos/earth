@@ -1,7 +1,7 @@
 [
 	{
-		"href": "/blog",
-		"id": "blog"
+		"href": "/",
+		"id": "home"
 	},
 	{
 		"href": "/blog/infrastructure",
