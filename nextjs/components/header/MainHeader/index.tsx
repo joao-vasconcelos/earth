@@ -1,6 +1,6 @@
 /* * */
 
-import { Container } from '@/components/Container';
+import { Container } from '@/components/shared/Container';
 import { MainHeaderLogo } from '@/components/header/MainHeaderLogo';
 import { MainHeaderNavigationDesktop } from '@/components/header/MainHeaderNavigationDesktop';
 import { MainHeaderNavigationMobile } from '@/components/header/MainHeaderNavigationMobile';

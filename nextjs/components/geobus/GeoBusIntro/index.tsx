@@ -1,7 +1,7 @@
 /* * */
 
-import { Container } from '@/components/Container';
-import { Section } from '@/components/Section';
+import { Container } from '@/components/shared/Container';
+import { Section } from '@/components/shared/Section';
 import { useTranslations } from 'next-intl';
 
 import styles from './styles.module.css';

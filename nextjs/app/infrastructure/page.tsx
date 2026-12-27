@@ -1,6 +1,6 @@
 /* * */
 
-import Redirecting from '@/components/Redirecting/Redirecting';
+import Redirecting from '@/components/shared/Redirecting/Redirecting';
 
 /* * */
 

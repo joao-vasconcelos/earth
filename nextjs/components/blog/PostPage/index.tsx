@@ -1,7 +1,7 @@
 /* * */
 
-import { Container } from '@/components/Container';
-import { Section } from '@/components/Section';
+import { Container } from '@/components/shared/Container';
+import { Section } from '@/components/shared/Section';
 import { markdownToHtml } from '@/utils/markdown-to-html';
 import { DateTime } from 'luxon';
 import { notFound } from 'next/navigation';

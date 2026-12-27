@@ -2,9 +2,9 @@
 
 import LinkedinLogoDark from '@/assets/me/linkedin-dark.svg';
 import LinkedinLogoLight from '@/assets/me/linkedin-light.svg';
-import { Container } from '@/components/Container';
-import { ThemeSwitch } from '@/components/responsive/ThemeSwitch';
-import { Section } from '@/components/Section';
+import { Container } from '@/components/shared/Container';
+import { ThemeSwitch } from '@/components/shared/ThemeSwitch';
+import { Section } from '@/components/shared/Section';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 

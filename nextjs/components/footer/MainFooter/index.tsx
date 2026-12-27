@@ -1,8 +1,8 @@
 /* * */
 
-import { Container } from '@/components/Container';
+import { Container } from '@/components/shared/Container';
 import { ThemeSwitcher } from '@/components/footer/ThemeSwitcher';
-import { Section } from '@/components/Section';
+import { Section } from '@/components/shared/Section';
 import { IconBrandBluesky, IconBrandGithub, IconMail } from '@tabler/icons-react';
 import Link from 'next/link';
 

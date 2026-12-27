@@ -1,8 +1,8 @@
 /* * */
 
 import { BlogListItem } from '@/components/blog/BlogListItem';
-import { Container } from '@/components/Container';
-import { Section } from '@/components/Section';
+import { Container } from '@/components/shared/Container';
+import { Section } from '@/components/shared/Section';
 import { getPublishedPosts } from '@/utils/posts.mjs';
 
 import styles from './styles.module.css';

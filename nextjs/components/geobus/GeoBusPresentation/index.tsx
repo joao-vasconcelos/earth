@@ -1,9 +1,9 @@
 /* * */
 
 import GeoBusAppIcon from '@/assets/geobus/geobus-icon.png';
-import { Container } from '@/components/Container';
+import { Container } from '@/components/shared/Container';
 import { GeoBusPresentationBadgeInactive } from '@/components/geobus/GeoBusPresentationBadgeInactive';
-import { Section } from '@/components/Section';
+import { Section } from '@/components/shared/Section';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 

@@ -3,8 +3,8 @@
 import GeoBusScreenshot1 from '@/assets/geobus/geobus-screenshot-1.png';
 import GeoBusScreenshot2 from '@/assets/geobus/geobus-screenshot-2.png';
 import GeoBusScreenshot3 from '@/assets/geobus/geobus-screenshot-3.png';
-import { Container } from '@/components/Container';
-import { Section } from '@/components/Section';
+import { Container } from '@/components/shared/Container';
+import { Section } from '@/components/shared/Section';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 

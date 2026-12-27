@@ -1,6 +1,6 @@
 /* * */
 
-import { MainWrapper } from '@/components/MainWrapper';
+import { MainWrapper } from '@/components/shared/MainWrapper';
 import { ThemeContextProvider } from '@/contexts/Theme.context';
 import { availableFormats } from '@/i18n/config';
 import { NextIntlClientProvider } from 'next-intl';
