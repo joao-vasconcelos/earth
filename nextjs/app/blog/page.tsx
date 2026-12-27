@@ -1,9 +1,9 @@
 /* * */
 
-import { BlogPage } from '@/components/blog/BlogPage';
+import Redirecting from '@/components/Redirecting/Redirecting';
 
 /* * */
 
 export default function Page() {
-	return <BlogPage />;
+	return <Redirecting destination="/" />;
 }
