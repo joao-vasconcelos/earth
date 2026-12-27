@@ -5,7 +5,6 @@ status: "published"
 author:
   name: "João de Vasconcelos"
   picture: "https://avatars.githubusercontent.com/u/10943992?v=4"
-slug: "apagao-2025"
 coverImage: ""
 ---
 

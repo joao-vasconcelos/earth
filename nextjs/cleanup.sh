@@ -2,8 +2,6 @@
 
 echo "Starting cleanup..."
 
-find . -type d \( -name "node_modules" -o -name ".next" -o -name "dist" -o -name ".turbo" \) -prune -exec rm -rf {} +
-
-find . -type f -name "package-lock.json" -exec rm -f {} +
+find . -type d \( -name "node_modules" -o -name ".next" -o -name "out" -o -name "dist" -o -name ".turbo" \) -prune -exec rm -rf {} +
 
 echo "Cleanup complete!"

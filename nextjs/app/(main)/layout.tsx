@@ -17,7 +17,7 @@ const workSans = Work_Sans({
 
 export const metadata = {
 	description: 'Hey! I`m João de Vasconcelos. Come take a look at my work :)',
-	metadataBase: process.env.VERCEL_URL ? new URL(`https://${process.env.VERCEL_URL}`) : new URL(`http://0.0.0.0:${process.env.PORT || 3000}`),
+	metadataBase: new URL(process.env.SITE_URL || 'https://joao.earth'),
 	title: 'Earth › João',
 };
 

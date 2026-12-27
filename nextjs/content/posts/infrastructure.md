@@ -5,8 +5,7 @@ status: "published"
 author:
   name: "João de Vasconcelos"
   picture: "https://avatars.githubusercontent.com/u/10943992?v=4"
-slug: "infrastructure"
-coverImage: "/api/outstatic/media/joao-vasconcelos/earth/production/nextjs/nextjs/public/outstatic/media/infrastructure-cover-U5MD.jpg"
+coverImage: "/media/infrastructure-cover-U5MD.jpg"
 isListed: true
 ---
 

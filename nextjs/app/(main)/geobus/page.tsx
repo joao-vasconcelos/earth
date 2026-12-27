@@ -1,11 +1,9 @@
 /* * */
 
-import { GeoBusPage } from '@/components/geobus/GeoBusPage';
-import { redirect } from 'next/navigation';
+import Redirecting from '@/components/Redirecting/Redirecting';
 
 /* * */
 
 export default function Page() {
-	redirect('/');
-	return <GeoBusPage />;
+	return <Redirecting destination="/blog/" />;
 }

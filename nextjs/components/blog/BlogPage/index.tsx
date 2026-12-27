@@ -3,14 +3,14 @@
 import { BlogListItem } from '@/components/blog/BlogListItem';
 import { Container } from '@/components/Container';
 import { Section } from '@/components/Section';
-import { getDocuments } from 'outstatic/server';
+import { getPublishedPosts } from '@/utils/posts.mjs';
 
 import styles from './styles.module.css';
 
 /* * */
 
 async function getData() {
-	const allPublishedPosts = getDocuments('posts', ['slug', 'title', 'isListed']);
+	const allPublishedPosts = getPublishedPosts();
 	const allListedPosts = allPublishedPosts.filter(item => item.isListed);
 	return allListedPosts;
 }

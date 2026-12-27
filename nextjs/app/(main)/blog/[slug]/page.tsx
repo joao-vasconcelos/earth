@@ -1,13 +1,15 @@
 /* * */
 
 import { PostPage } from '@/components/blog/PostPage';
-import { getDocumentSlugs } from 'outstatic/server';
+import { getPublishedPosts } from '@/utils/posts.mjs';
 
 /* * */
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-	const posts = getDocumentSlugs('posts');
-	return posts.map(slug => ({ slug }));
+	const posts = getPublishedPosts();
+	return posts.map(({ slug }) => ({ slug }));
 }
 
 /* * */

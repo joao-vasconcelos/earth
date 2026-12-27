@@ -1,9 +1,9 @@
 /* * */
 
-import { redirect } from 'next/navigation';
+import Redirecting from '@/components/Redirecting/Redirecting';
 
 /* * */
 
 export default function Layout() {
-	redirect('/');
+	return <Redirecting destination="/blog/" />;
 }

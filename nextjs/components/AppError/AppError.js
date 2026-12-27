@@ -2,6 +2,7 @@
 
 /* * */
 
+import { sitePath } from '@/utils/site-path';
 import { IconTrafficCone } from '@tabler/icons-react';
 import { useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
@@ -35,7 +36,7 @@ export default function AppError() {
 	// C. Handle actions
 
 	const handleGoToHomepage = () => {
-		window.location = '/';
+		window.location.assign(sitePath('/'));
 	};
 
 	//

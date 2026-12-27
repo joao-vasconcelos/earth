@@ -5,23 +5,16 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 /* * */
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 const nextConfig: NextConfig = {
+	basePath,
+	env: { NEXT_PUBLIC_BASE_PATH: basePath },
+	agentRules: false,
+	images: { unoptimized: true },
+	output: 'export',
 	reactStrictMode: true,
-	async redirects() {
-		return [
-
-			/* DEFAULT */
-
-			{ destination: '/blog', permanent: false, source: '/' },
-
-			/* LEGACY */
-
-			{ destination: '/blog/infrastructure', permanent: true, source: '/infrastructure' },
-
-		];
-	},
+	trailingSlash: true,
 };
-
-/* * */
 
 export default createNextIntlPlugin()(nextConfig);

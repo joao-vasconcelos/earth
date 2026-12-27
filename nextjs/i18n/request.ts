@@ -1,9 +1,7 @@
-'use server';
-
 /* * */
 
-import { availableFormats } from '@/i18n/config';
-// import { getUserLocale } from '@/i18n/locale';
+import { availableFormats, defaultLocaleCode } from '@/i18n/config';
+import translationMessages from '@/i18n/translations/pt.json';
 import { getRequestConfig } from 'next-intl/server';
 
 /* * */
@@ -14,12 +12,7 @@ export default getRequestConfig(async () => {
 	//
 	// Get user best locale option
 
-	const locale = 'pt'; // await getUserLocale();
-
-	//
-	// Get messages for the given locale
-
-	const translationMessages = (await import(`/i18n/translations/${locale}.json`)).default;
+	const locale = defaultLocaleCode;
 
 	//
 	// Return the request configuration

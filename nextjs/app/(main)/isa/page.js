@@ -1,9 +1,5 @@
-'use client';
-
-import { useEffect } from 'react';
+import Redirecting from '@/components/Redirecting/Redirecting';
 
 export default function Isa() {
-	useEffect(() => {
-		window.location.assign('/');
-	});
+	return <Redirecting destination="/blog/" />;
 }
