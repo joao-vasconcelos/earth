@@ -1,7 +1,7 @@
 /* * */
 
 import { BlogListItem } from '@/components/blog/BlogListItem';
-import { ProjectTimeline } from '@/components/ProjectTimeline';
+import { ProjectTimeline } from '@/components/home/ProjectTimeline';
 import { Container } from '@/components/shared/Container';
 import { Section } from '@/components/shared/Section';
 import { getPublishedPosts } from '@/utils/posts.mjs';
