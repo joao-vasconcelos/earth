@@ -1,0 +1,20 @@
+[
+	{
+		"title": "Carris Metropolitana API",
+		"description": "An open API for tracking buses across the Lisbon metropolitan area. Each bus reports its position roughly every 20 seconds.",
+		"links": [
+			{ "label": "Explore the API", "href": "https://api.carrismetropolitana.pt/" },
+			{ "label": "See the live map", "href": "https://carrismetropolitana.pt/vehicles" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/register-mockup-1.png", "alt": "POS Register’s cashier interface" }
+		]
+	},
+	{
+		"title": "POS Register",
+		"description": "I designed and built a point-of-sale system for a busy cafeteria. Large buttons help cashiers ring up orders quickly and avoid mistakes.",
+		"media": [
+			{ "type": "image", "src": "/media/register-mockup-1.png", "alt": "POS Register’s cashier interface" }
+		]
+	}
+]

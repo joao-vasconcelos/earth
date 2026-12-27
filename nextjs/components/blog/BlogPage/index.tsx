@@ -1,6 +1,7 @@
 /* * */
 
 import { BlogListItem } from '@/components/blog/BlogListItem';
+import { ProjectTimeline } from '@/components/ProjectTimeline';
 import { Container } from '@/components/shared/Container';
 import { Section } from '@/components/shared/Section';
 import { getPublishedPosts } from '@/utils/posts.mjs';
@@ -36,7 +37,10 @@ export async function BlogPage() {
 					Welcome to my website — here you'll find explorations of projects I've been doing. Normalmente em inglês, mas às vezes em português.
 				</p>
 
-				<div className={styles.postsList}>
+				<ProjectTimeline />
+
+				<section aria-labelledby="blog" className={styles.postsList}>
+					<h2 id="blog">Blog</h2>
 					{posts.map(item => (
 						<BlogListItem
 							key={item.slug}
@@ -45,7 +49,7 @@ export async function BlogPage() {
 							title={item.title}
 						/>
 					))}
-				</div>
+				</section>
 
 			</Section>
 		</Container>
