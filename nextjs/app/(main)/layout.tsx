@@ -3,8 +3,6 @@
 import { MainWrapper } from '@/components/MainWrapper';
 import { ThemeContextProvider } from '@/contexts/Theme.context';
 import { availableFormats } from '@/i18n/config';
-import { Analytics } from '@vercel/analytics/next';
-import { SpeedInsights } from '@vercel/speed-insights/next';
 import { NextIntlClientProvider } from 'next-intl';
 import { Work_Sans } from 'next/font/google';
 
@@ -37,8 +35,6 @@ export default function RootLayout({ children }) {
 					</NextIntlClientProvider>
 				</body>
 			</html>
-			<Analytics />
-			<SpeedInsights />
 		</ThemeContextProvider>
 	);
 }

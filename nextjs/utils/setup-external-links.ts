@@ -14,7 +14,6 @@ export const rehypeExternalLinks: Plugin = () => {
 			if (href && /^https?:\/\//.test(href) && !href.includes('joao.earth')) {
 				node.properties = {
 					...node.properties,
-					rel: 'noopener noreferrer',
 					target: '_blank',
 				};
 			}
