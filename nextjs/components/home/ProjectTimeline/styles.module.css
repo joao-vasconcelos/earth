@@ -12,39 +12,17 @@
 	position: relative;
 	font-size: 22px;
 	line-height: 1.2;
-	padding-left: 30px;
 }
 
 .timeline li:not(:last-child) {
 	padding-bottom: 75px;
 }
 
-.timeline li:not(:last-child)::before {
-	position: absolute;
-	top: 0.5lh;
-	left: 0;
-	height: 100%;
-	content: '';
-	border-left: 1px solid var(--theme-border-100);
-}
-
-.timeline li::after {
-	position: absolute;
-	top: 0.5lh;
-	transform: translateY(-50%);
-	left: -5px;
-	width: 11px;
-	height: 11px;
-	content: '';
-	background: var(--theme-accent);
-	border-radius: 50%;
-}
-
 .details {
 	display: grid;
 	line-height: 1.6;
 	gap: 10px;
-	max-width: var(--max-width-sm);
+	max-width: var(--max-width-md);
 	overflow-wrap: anywhere;
 }
 
