@@ -40,7 +40,8 @@
 		"tagline": "A faster checkout with improved accuracy.",
 		"description": "I designed and built a point-of-sale system for a large office cafeteria. There was a specific need to associate orders with individual employees quickly and accurately. The solution was a dedicated system with NFC card readers and a bold interface to prevent mistakes and speed up the checkout process.",
 		"media": [
-			{ "type": "image", "src": "/media/kiosk-1.png", "alt": "POS Register cashier interface" }
+			{ "type": "image", "src": "/media/kiosk-1.png", "alt": "POS Register cashier interface" },
+			{ "type": "image", "src": "/media/kiosk-2.png", "alt": "POS Register overview interface" }
 		]
 	}
 ]
