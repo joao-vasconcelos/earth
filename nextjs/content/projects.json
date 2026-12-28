@@ -1,17 +1,20 @@
 [
 	{
-		"title": "Carris Metropolitana API",
-		"description": "An open API for tracking buses across the Lisbon metropolitan area. Each bus reports its position roughly every 20 seconds.",
+		"title": "GO Platform",
+		"description": "A unified platform to plan, monitor and continuously improve public transit operations, for public transit authorities. Currently in use by most Portuguese PTA's to track private operators performance.",
 		"links": [
-			{ "label": "Explore the API", "href": "https://api.carrismetropolitana.pt/" },
-			{ "label": "See the live map", "href": "https://carrismetropolitana.pt/vehicles" }
-		],
-		"media": [
-			{ "type": "image", "src": "/media/register-mockup-1.png", "alt": "POS Register’s cashier interface" }
+			{ "label": "Explore the Platform", "href": "https://go.tmlmobilidade.pt" }
 		]
 	},
 	{
-		"title": "POS Register",
+		"title": "Carris Metropolitana",
+		"description": "A unified platform to plan, monitor and continuously improve public transit operations, for public transit authorities. Currently in use by most Portuguese PTA's to track private operators performance.",
+		"links": [
+			{ "label": "Explore the Platform", "href": "https://go.tmlmobilidade.pt" }
+		]
+	},
+	{
+		"title": "Kiosk",
 		"description": "I designed and built a point-of-sale system for a busy cafeteria. Large buttons help cashiers ring up orders quickly and avoid mistakes.",
 		"media": [
 			{ "type": "image", "src": "/media/register-mockup-1.png", "alt": "POS Register’s cashier interface" }

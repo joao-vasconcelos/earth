@@ -30,7 +30,7 @@ export function ProjectTimeline() {
 							{project.links?.length ? (
 								<div className={styles.links}>
 									{project.links.map(link => (
-										<a key={link.href} href={staticContentUrl(link.href)}>{link.label}</a>
+										<a key={link.href} href={staticContentUrl(link.href)} target="_blank">{link.label}</a>
 									))}
 								</div>
 							) : null}
