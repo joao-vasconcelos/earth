@@ -4,7 +4,7 @@
 }
 
 .timeline ol {
-	margin: 30px 0 0 5px;
+	margin: 0 0 0 5px;
 	list-style: none;
 }
 
@@ -16,7 +16,7 @@
 }
 
 .timeline li:not(:last-child) {
-	padding-bottom: 45px;
+	padding-bottom: 75px;
 }
 
 .timeline li:not(:last-child)::before {
@@ -53,6 +53,15 @@
 }
 
 .details p {
+	color: var(--theme-text-200);
+	font-size: 16px;
+}
+
+.details .tagline {
+	margin-top: 10px;
+	/* font-size: 15px; */
+	font-weight: 600;
+	line-height: 1.4;
 	color: var(--theme-text-200);
 }
 
@@ -114,6 +123,7 @@
 	height: 110px;
 	object-fit: cover;
 	border-radius: var(--border-radius-md);
+	border: 1px solid var(--theme-border-100);
 }
 
 .media video {

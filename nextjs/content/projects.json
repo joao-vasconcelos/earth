@@ -1,25 +1,45 @@
 [
 	{
 		"title": "GO Platform",
-		"description": "I envisioned, designed and built a unified platform to plan, monitor and continuously improve public transit operations. Currently in use by most Portuguese Public Transit Authorities to track private operators performance.",
+		"tagline": "A unified platform to plan, monitor and continuously improve public transit operations.",
+		"description": "I have envisioned, designed and built the platform from the ground up, while simultaneously defining processes and standards for setting up a modern bus operation focused on passenger satisfaction. Currently in use by most Portuguese Public Transit Authorities to track private operators performance.",
 		"links": [
 			{ "label": "Explore the Platform", "thumbnail": true, "href": "https://go.tmlmobilidade.pt" }
 		],
 		"media": [
-			{ "type": "image", "src": "/media/go-1.png", "alt": "GO Platform interface" },
-			{ "type": "image", "src": "/media/go-2.png", "alt": "GO Platform dashboard" }
+			{ "type": "image", "src": "/media/go-1.png", "alt": "GO Platform - Lines view" },
+			{ "type": "image", "src": "/media/go-2.png", "alt": "GO Platform - Rides view" }
 		]
 	},
 	{
 		"title": "Carris Metropolitana",
-		"description": "CM is the largest public transit operator in the country, with more than 21.000 trips per day. I have designed and implemented all systems required to provide quality, real-time information to passengers, planners and stakeholders.",
+		"tagline": "CM is the largest public transit operator in Portugal, with more than 21K trips per day and a record of 805K passengers in a single day.",
+		"description": "I have designed and implemented the public facing website and mobile apps as well as the systems required to provide high-quality, real-time information to passengers and stakeholders.",
 		"links": [
-			{ "label": "Check the Website", "href": "https://go.tmlmobilidade.pt" },
-			{ "label": "Check the Website", "href": "https://go.tmlmobilidade.pt" }
+			{ "label": "Open the Website", "href": "https://carrismetropolitana.pt" },
+			{ "label": "Download Mobile App", "href": "https://carrismetropolitana.pt/app" },
+			{ "label": "Explore the Open API", "href": "https://go.tmlmobilidade.pt/hub/docs/api" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/cm-1.png", "alt": "Carris Metropolitana website" }
+		]
+	},
+	{
+		"title": "App navegante®",
+		"tagline": "CM is the largest public transit operator in Portugal, with more than 21K trips per day and a record of 805K passengers in a single day.",
+		"description": "I have designed and implemented the public facing website and mobile apps as well as the systems required to provide high-quality, real-time information to passengers and stakeholders.",
+		"links": [
+			{ "label": "Open the Website", "href": "https://go.tmlmobilidade.pt" },
+			{ "label": "Download Mobile App", "href": "https://go.tmlmobilidade.pt" },
+			{ "label": "Explore the Open API", "href": "https://go.tmlmobilidade.pt" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/cm-1.png", "alt": "Carris Metropolitana website" }
 		]
 	},
 	{
 		"title": "Kiosk",
+		"tagline": "A faster checkout for busy cafeterias",
 		"description": "I designed and built a point-of-sale system for a busy cafeteria. Large buttons help cashiers ring up orders quickly and avoid mistakes.",
 		"media": [
 			{ "type": "image", "src": "/media/register-mockup-1.png", "alt": "POS Register’s cashier interface" }

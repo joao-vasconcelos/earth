@@ -25,7 +25,7 @@ export function AboutMeIntro() {
 		<Container className={styles.container}>
 			<Section paddingBottom paddingTop>
 				<div className={styles.innerWrapper}>
-					<Image alt={t('profile_pic.alt')} className={styles.profilePic} src={ProfilePic} priority />
+					<Image alt={t('profile_pic.alt')} className={styles.profilePic} src={ProfilePic} preload />
 					<div className={styles.headingsWrapper}>
 						<h1 className={styles.heading}>{t('heading')}</h1>
 						<h2 className={styles.subheading}>{t('subheading')}</h2>

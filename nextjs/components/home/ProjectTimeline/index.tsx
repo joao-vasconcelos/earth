@@ -9,6 +9,7 @@ import styles from './styles.module.css';
 
 interface Project {
 	title: string
+	tagline?: string
 	description: string
 	links?: { label: string, href: string, thumbnail?: boolean }[]
 	media?: { type: string, src: string, alt: string }[]
@@ -30,14 +31,17 @@ export function ProjectTimeline() {
 }
 
 function ProjectItem({ project }: { project: Project }) {
-	const { title, description, links = [], media = [] } = project;
+	const { title, tagline, description, links = [], media = [] } = project;
 	const textLinks = links.filter(link => !link.thumbnail);
 	const thumbnails = links.filter(link => link.thumbnail);
 
 	return (
 		<li>
 			<div className={styles.details}>
-				<h3>{title}</h3>
+				<div>
+					<h3>{title}</h3>
+					{tagline && <p className={styles.tagline}>{tagline}</p>}
+				</div>
 				<p>{description}</p>
 				{textLinks.length > 0 && (
 					<div className={styles.links}>

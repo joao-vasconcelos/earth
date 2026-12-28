@@ -34,7 +34,7 @@ export async function HomePage() {
 			<Section paddingTop>
 
 				<p className={styles.intro}>
-					Welcome to my website — here you'll find explorations of projects I've been doing. Normalmente em inglês, mas às vezes em português.
+					Welcome to my website — here you'll find a timeline of projects I've been doing. For me, technology is a tool to solve real-world problems, not as an end in itself.
 				</p>
 
 				<ProjectTimeline />
