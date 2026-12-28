@@ -26,12 +26,10 @@
 	},
 	{
 		"title": "App navegante®",
-		"tagline": "CM is the largest public transit operator in Portugal, with more than 21K trips per day and a record of 805K passengers in a single day.",
-		"description": "I have designed and implemented the public facing website and mobile apps as well as the systems required to provide high-quality, real-time information to passengers and stakeholders.",
+		"tagline": "The central point for navigating public transit in Lisbon",
+		"description": "I have bootstraped the project by establishing the design and development standards that would guide the continuous improvement of the app.",
 		"links": [
-			{ "label": "Open the Website", "href": "https://go.tmlmobilidade.pt" },
-			{ "label": "Download Mobile App", "href": "https://go.tmlmobilidade.pt" },
-			{ "label": "Explore the Open API", "href": "https://go.tmlmobilidade.pt" }
+			{ "label": "Download the App", "href": "https://carrismetropolitana.pt/app-navegante" }
 		],
 		"media": [
 			{ "type": "image", "src": "/media/cm-1.png", "alt": "Carris Metropolitana website" }
