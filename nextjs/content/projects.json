@@ -1,0 +1,47 @@
+[
+	{
+		"title": "GO Platform",
+		"tagline": "A unified platform to plan, monitor and continuously improve public transit operations.",
+		"description": "I have envisioned, designed and built the platform from the ground up, while simultaneously defining processes and standards for setting up a modern bus operation focused on passenger satisfaction. Currently in use by most Portuguese Public Transit Authorities to track private operators performance.",
+		"links": [
+			{ "label": "Explore the Platform", "thumbnail": true, "href": "https://go.tmlmobilidade.pt" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/go-1.png", "alt": "GO Platform - Lines view" },
+			{ "type": "image", "src": "/media/go-2.png", "alt": "GO Platform - Rides view" }
+		]
+	},
+	{
+		"title": "Carris Metropolitana",
+		"tagline": "CM is the largest public transit operator in Portugal, with more than 21K trips per day and a record of 805K passengers in a single day.",
+		"description": "I have designed and implemented the public facing website and mobile apps as well as the systems required to provide high-quality, real-time information to passengers and stakeholders.",
+		"links": [
+			{ "label": "Open the Website", "href": "https://carrismetropolitana.pt" },
+			{ "label": "Download Mobile App", "href": "https://carrismetropolitana.pt/app" },
+			{ "label": "Explore the Open API", "href": "https://go.tmlmobilidade.pt/hub/docs/api" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/cm-1.png", "alt": "Carris Metropolitana website" }
+		]
+	},
+	{
+		"title": "App navegante®",
+		"tagline": "The central point for navigating public transit in Lisbon",
+		"description": "I have bootstraped the project by establishing the design and development standards that would guide the continuous improvement of the app.",
+		"links": [
+			{ "label": "Download the App", "href": "https://carrismetropolitana.pt/app-navegante" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/cm-1.png", "alt": "Carris Metropolitana website" }
+		]
+	},
+	{
+		"title": "Kiosk",
+		"tagline": "A faster checkout with improved accuracy.",
+		"description": "I designed and built a point-of-sale system for a large office cafeteria. There was a specific need to associate orders with individual employees quickly and accurately. The solution was a dedicated system with NFC card readers and a bold interface to prevent mistakes and speed up the checkout process.",
+		"media": [
+			{ "type": "image", "src": "/media/kiosk-1.png", "alt": "POS Register cashier interface" },
+			{ "type": "image", "src": "/media/kiosk-2.png", "alt": "POS Register overview interface" }
+		]
+	}
+]

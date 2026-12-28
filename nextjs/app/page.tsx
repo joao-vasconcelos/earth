@@ -1,9 +1,9 @@
 /* * */
 
-import { BlogPage } from '@/components/blog/BlogPage';
+import { HomePage } from '@/components/home/HomePage';
 
 /* * */
 
 export default function Page() {
-	return <BlogPage />;
+	return <HomePage />;
 }
