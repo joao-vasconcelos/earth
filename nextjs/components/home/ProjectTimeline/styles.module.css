@@ -62,12 +62,41 @@
 	gap: 5px 20px;
 }
 
+.links a {
+	font-size: 16px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
 .media {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 12px;
 	align-items: flex-start;
 	margin-top: 16px;
+}
+
+.linkThumbnail {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	align-items: center;
+	justify-content: center;
+	width: 160px;
+	max-width: 100%;
+	min-height: 110px;
+	padding: 12px;
+	font-size: 15px;
+	line-height: 1.3;
+	text-align: center;
+	overflow-wrap: anywhere;
+	background: color-mix(in srgb, var(--theme-accent) 9%, transparent);
+	border-radius: var(--border-radius-md);
+}
+
+.linkThumbnail:hover,
+.linkThumbnail:focus-visible {
+	background: color-mix(in srgb, var(--theme-accent) 16%, transparent);
 }
 
 .thumbnail {

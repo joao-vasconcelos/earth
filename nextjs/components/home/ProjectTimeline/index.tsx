@@ -1,5 +1,6 @@
 import data from '@/content/projects.json';
 import { staticContentUrl } from '@/utils/setup-static-links';
+import { IconLink } from '@tabler/icons-react';
 
 import { ProjectImage } from './ProjectImage';
 import styles from './styles.module.css';
@@ -9,7 +10,7 @@ import styles from './styles.module.css';
 interface Project {
 	title: string
 	description: string
-	links?: { label: string, href: string }[]
+	links?: { label: string, href: string, thumbnail?: boolean }[]
 	media?: { type: string, src: string, alt: string }[]
 }
 
@@ -22,31 +23,45 @@ export function ProjectTimeline() {
 	return (
 		<section className={styles.timeline} aria-labelledby="projects">
 			<ol>
-				{projects.map(project => (
-					<li key={project.title}>
-						<div className={styles.details}>
-							<h3>{project.title}</h3>
-							<p>{project.description}</p>
-							{project.links?.length ? (
-								<div className={styles.links}>
-									{project.links.map(link => (
-										<a key={link.href} href={staticContentUrl(link.href)} target="_blank">{link.label}</a>
-									))}
-								</div>
-							) : null}
-						</div>
-						{project.media?.length ? (
-							<div className={styles.media}>
-								{project.media.map(({ type, src, alt }) => type === 'video' ? (
-									<video key={src} aria-label={alt} controls preload="metadata" src={staticContentUrl(src)} />
-								) : (
-									<ProjectImage key={src} alt={alt} src={staticContentUrl(src)} />
-								))}
-							</div>
-						) : null}
-					</li>
-				))}
+				{projects.map(project => <ProjectItem key={project.title} project={project} />)}
 			</ol>
 		</section>
+	);
+}
+
+function ProjectItem({ project }: { project: Project }) {
+	const { title, description, links = [], media = [] } = project;
+	const textLinks = links.filter(link => !link.thumbnail);
+	const thumbnails = links.filter(link => link.thumbnail);
+
+	return (
+		<li>
+			<div className={styles.details}>
+				<h3>{title}</h3>
+				<p>{description}</p>
+				{textLinks.length > 0 && (
+					<div className={styles.links}>
+						{textLinks.map(({ href, label }, index) => (
+							<a key={index} href={staticContentUrl(href)} target="_blank">{label}</a>
+						))}
+					</div>
+				)}
+			</div>
+			{(media.length > 0 || thumbnails.length > 0) && (
+				<div className={styles.media}>
+					{media.map(({ type, src, alt }) => type === 'video' ? (
+						<video key={src} aria-label={alt} controls preload="metadata" src={staticContentUrl(src)} />
+					) : (
+						<ProjectImage key={src} alt={alt} src={staticContentUrl(src)} />
+					))}
+					{thumbnails.map(({ href, label }, index) => (
+						<a key={index} className={styles.linkThumbnail} href={staticContentUrl(href)} target="_blank">
+							<IconLink aria-hidden="true" size={20} />
+							{label}
+						</a>
+					))}
+				</div>
+			)}
+		</li>
 	);
 }

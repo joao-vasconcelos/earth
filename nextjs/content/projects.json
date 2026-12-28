@@ -1,16 +1,21 @@
 [
 	{
 		"title": "GO Platform",
-		"description": "A unified platform to plan, monitor and continuously improve public transit operations, for public transit authorities. Currently in use by most Portuguese PTA's to track private operators performance.",
+		"description": "I envisioned, designed and built a unified platform to plan, monitor and continuously improve public transit operations. Currently in use by most Portuguese Public Transit Authorities to track private operators performance.",
 		"links": [
-			{ "label": "Explore the Platform", "href": "https://go.tmlmobilidade.pt" }
+			{ "label": "Explore the Platform", "thumbnail": true, "href": "https://go.tmlmobilidade.pt" }
+		],
+		"media": [
+			{ "type": "image", "src": "/media/go-1.png", "alt": "GO Platform interface" },
+			{ "type": "image", "src": "/media/go-2.png", "alt": "GO Platform dashboard" }
 		]
 	},
 	{
 		"title": "Carris Metropolitana",
-		"description": "A unified platform to plan, monitor and continuously improve public transit operations, for public transit authorities. Currently in use by most Portuguese PTA's to track private operators performance.",
+		"description": "CM is the largest public transit operator in the country, with more than 21.000 trips per day. I have designed and implemented all systems required to provide quality, real-time information to passengers, planners and stakeholders.",
 		"links": [
-			{ "label": "Explore the Platform", "href": "https://go.tmlmobilidade.pt" }
+			{ "label": "Check the Website", "href": "https://go.tmlmobilidade.pt" },
+			{ "label": "Check the Website", "href": "https://go.tmlmobilidade.pt" }
 		]
 	},
 	{
